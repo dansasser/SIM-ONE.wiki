@@ -213,10 +213,10 @@ Governed cognition represents a paradigm shift from scaling-dependent AI to **ar
 ## Navigation
 
 ### Framework Documentation
-- [The SIM-ONE Manifesto](../MANIFESTO.md) - Complete philosophical foundation
-- [Five Laws Deep Dive](#five-laws) - Detailed explanation of cognitive governance principles
-- [Three Pillars Architecture](#three-pillars) - Framework structure and implementation
-- [Protocol Documentation](#protocols) - Complete guide to all nine cognitive protocols
+- [The SIM-ONE Manifesto](../blob/main/MANIFESTO.md) - Complete philosophical foundation
+- [Five Laws Deep Dive](#the-five-laws-of-cognitive-governance) - Detailed explanation of cognitive governance principles
+- [Three Pillars Architecture](#what-is -governed-cognition) - Framework structure and implementation
+- [Protocol Documentation](../tree/main/protocols) - Complete guide to all nine cognitive protocols
 
 ### Technical Implementation  
 - [mCP Server Setup](#setup) - Installation and configuration guide
@@ -231,9 +231,9 @@ Governed cognition represents a paradigm shift from scaling-dependent AI to **ar
 - [Enterprise Deployment](#enterprise) - Scalable organizational AI
 
 ### Community & Support
-- [Contributing Guidelines](../CONTRIBUTING.md) - How to contribute to governed cognition
-- [Security Policy](../SECURITY.md) - Responsible disclosure and security practices
-- [Code of Conduct](../CODE_OF_CONDUCT.md) - Community standards and expectations
+- [Contributing Guidelines](../blob/main/CONTRIBUTING.md) - How to contribute to governed cognition
+- [Security Policy](../blob/main/SECURITY.md) - Responsible disclosure and security practices
+- [Code of Conduct](../blob/main/CODE_OF_CONDUCT.md) - Community standards and expectations
 
 ---
 
