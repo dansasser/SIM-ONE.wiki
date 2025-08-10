@@ -215,14 +215,14 @@ Governed cognition represents a paradigm shift from scaling-dependent AI to **ar
 ### Framework Documentation
 - [The SIM-ONE Manifesto](../blob/main/MANIFESTO.md) - Complete philosophical foundation
 - [Five Laws Deep Dive](#the-five-laws-of-cognitive-governance) - Detailed explanation of cognitive governance principles
-- [Three Pillars Architecture](#what-is -governed-cognition) - Framework structure and implementation
+- [Three Pillars Architecture](#what-is-governed-cognition) - Framework structure and implementation
 - [Protocol Documentation](../tree/main/protocols) - Complete guide to all nine cognitive protocols
 
 ### Technical Implementation  
-- [mCP Server Setup](#setup) - Installation and configuration guide
-- [API Documentation](#api) - Complete endpoint reference
-- [Protocol Development](#development) - Creating custom cognitive protocols
-- [Multi-Agent Workflows](#workflows) - Orchestrating complex cognitive tasks
+- [mCP Server Setup](../tree/main/code) - Installation and configuration guide
+- [API Documentation](../blob/main/code/docs/API_DOCUMENTATION.md) - Complete endpoint reference
+- [Protocol Development](#core-architecture-the-nine-protocols) - Creating custom cognitive protocols
+- [Multi-Agent Workflows](#multi-agent-cognitive-architecture) - Orchestrating complex cognitive tasks
 
 ### Use Case Guides
 - [Healthcare Implementation](#healthcare) - HIPAA-compliant governed cognition
